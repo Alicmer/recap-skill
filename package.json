@@ -1,0 +1,31 @@
+{
+  "name": "recap-skill",
+  "version": "1.0.0",
+  "description": "Turn short notes, Markdown, or a CSV of numbers into a scroll-driven recap page, a long share image, and social cards.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "recap": "./bin/recap.js"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.js",
+    "check": "node scripts/check.js",
+    "gallery": "node scripts/gallery.js",
+    "recap": "node bin/recap.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "recap",
+    "year-in-review",
+    "agent-skill",
+    "xiaohongshu",
+    "markdown"
+  ],
+  "dependencies": {
+    "playwright-core": "^1.57.0",
+    "subset-font": "^2.4.0"
+  }
+}
