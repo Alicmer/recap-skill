@@ -86,6 +86,12 @@ Chinese and English text uses bundled fonts under the SIL Open Font License 1.1:
 
 No account, no network request at render time, and no tracking.
 
+## Related projects
+
+- [cover-skill](https://github.com/Alicmer/cover-skill) — single Chinese-typography covers for Xiaohongshu, Douyin, Bilibili, and WeChat.
+- [carousel-skill](https://github.com/Alicmer/carousel-skill) — one outline turned into a Xiaohongshu-style multi-image carousel, a cover plus content slides.
+- [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — README banners, social preview cards, a terminal demo GIF, and bilingual launch drafts.
+
 ## License
 
 Code is MIT. See [LICENSE](LICENSE). Fonts stay under the OFL.
@@ -126,6 +132,12 @@ Markdown 可用这些小节：`数字`、`高光`、`时间线`、`摘录`、`�
 ### 示例说明
 
 仓库里的人物、项目和数字都是虚构样本，用来展示版式，不是真实统计。请只使用你自己提供的事实和数字。
+
+### 相关项目
+
+- [cover-skill](https://github.com/Alicmer/cover-skill) — 为小红书、抖音、B站和微信生成单张中文排版封面。
+- [carousel-skill](https://github.com/Alicmer/carousel-skill) — 把一份提纲做成小红书风格的多图轮播：一张封面，加上内容页。
+- [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — README 横幅、社交预览卡片、终端演示 GIF，以及中英双语发布草稿。
 
 ### 字体与许可
 
