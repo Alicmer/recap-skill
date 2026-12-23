@@ -90,6 +90,7 @@ No account, no network request at render time, and no tracking.
 
 - [cover-skill](https://github.com/Alicmer/cover-skill) — single Chinese-typography covers for Xiaohongshu, Douyin, Bilibili, and WeChat.
 - [carousel-skill](https://github.com/Alicmer/carousel-skill) — one outline turned into a Xiaohongshu-style multi-image carousel, a cover plus content slides.
+- [deck-skill](https://github.com/Alicmer/deck-skill) — a Markdown outline turned into a designed 16:9 slide deck, with PNG slides and a PDF.
 - [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — README banners, social preview cards, a terminal demo GIF, and bilingual launch drafts.
 
 ## License
@@ -137,6 +138,7 @@ Markdown 可用这些小节：`数字`、`高光`、`时间线`、`摘录`、`�
 
 - [cover-skill](https://github.com/Alicmer/cover-skill) — 为小红书、抖音、B站和微信生成单张中文排版封面。
 - [carousel-skill](https://github.com/Alicmer/carousel-skill) — 把一份提纲做成小红书风格的多图轮播：一张封面，加上内容页。
+- [deck-skill](https://github.com/Alicmer/deck-skill) — 把一份 Markdown 提纲做成 16:9 演示幻灯片，导出每页 PNG 和整套 PDF。
 - [repo-launch-kit](https://github.com/Alicmer/repo-launch-kit) — README 横幅、社交预览卡片、终端演示 GIF，以及中英双语发布草稿。
 
 ### 字体与许可
